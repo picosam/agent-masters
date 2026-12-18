@@ -116,6 +116,8 @@ YYYY-MM-DD`; never edit, move or delete, and leave filing and promotion to a
 Mac session. With no Dropbox tool in the session, say so and
 stop; a failed request or an empty search alone proves no file absent.
 
+Where the project sets no brand, a document, deck, canvas or dashboard made under the personal account takes Sable, the Design System published on that account; a project's own brand stands.
+
 ## Git discipline
 - Never mutate the default branch directly: work on a branch, named as the project's file or tool says, else by you, and say its name.
 - On the agreed working branch, commit logical units without asking, following project commit conventions.
